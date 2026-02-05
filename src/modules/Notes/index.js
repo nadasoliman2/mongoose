@@ -1,0 +1,1 @@
+export {default as notesrouter} from './notes.controller.js'
